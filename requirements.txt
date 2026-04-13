@@ -1,0 +1,9 @@
+# LangChain 核心
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+
+# PyYAML for config
+PyYAML>=6.0
+
+# 其他可选依赖
+# openai (如果需要直接调用OpenAI API)

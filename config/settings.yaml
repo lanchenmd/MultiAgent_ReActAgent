@@ -1,0 +1,18 @@
+# MiniMax API 配置
+# 请填写你的API信息
+
+third_party:
+  api_key: "sk-LTECiXodSzu6JLEt4vvuRLNPplrtcyA2XHET1nItPHcsgKTC"
+  base_url: "https://newapi.hizui.cn/v1"
+  model_name: "MiniMax-M2.7"
+
+official:
+  api_key: "sk-api-8InTp6-JOIEbybKcWrnmFOzCu8Jumv6H-xosrvqeLaRh9jc_F5zE1u4m7mEMyWbQXnAMa0itj5rHaYcPohEnRrqXNBJFXc6tC9LINS09MD9_9QZaugwxHfA"
+  base_url: "https://api.minimaxi.com/v1"
+  model_name: "MiniMax-M2.7"
+
+# Agent 配置
+agents:
+  max_iterations: 5
+  temperature: 0.7
+  verbose: true
